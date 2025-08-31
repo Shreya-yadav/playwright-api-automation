@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+
+# Playwright test artifacts
+playwright-report/
+allure-results/
+allure-report/
+test-results/
+test-reports.zip
+
+# Auth session files
+src/tests/storage/authenticated.json
+
+# Playwright run state
+.last-run.json
+
+# Logs, OS & IDE files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+
+# Optional: lock file (only if you prefer yarn/pnpm)
+# package-lock.json
+
+.env
